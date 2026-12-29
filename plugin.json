@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agent-skills",
+  "version": "1.0.0",
+  "description": "Personal cross-platform collection of reusable AI agent skills (Antigravity, Codex, Claude Code, Cursor, Gemini CLI).",
+  "author": {
+    "name": "pilpel1",
+    "url": "https://github.com/pilpel1"
+  },
+  "homepage": "https://github.com/pilpel1/agent-skills",
+  "repository": "https://github.com/pilpel1/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "antigravity",
+    "codex",
+    "claude-code",
+    "cursor",
+    "ui-design",
+    "prompts"
+  ]
+}

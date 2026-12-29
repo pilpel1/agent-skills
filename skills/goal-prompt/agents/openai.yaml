@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal Prompt"
+  short_description: "Draft measurable prompts for Codex Goal mode"
+  default_prompt: "Use $goal-prompt to turn my project objective into a clear, verifiable /goal prompt."
